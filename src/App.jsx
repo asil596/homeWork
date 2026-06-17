@@ -23,7 +23,6 @@ function App() {
     <div>
       <Navbar isDark={isDark} toggleTheme={toggleTheme} />
       <main>
-        {/* hello  */}
         <Hero />
         <Features />
       </main>
